@@ -1,12 +1,9 @@
 <!-- (c) Layout inspired by original, re-styled to ACID RAVE GLITCHCORE by AI -->
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Silkscreen&display=swap');
-
 :root{
 --acid1:#ff00e0;--acid2:#00ffee;--acid3:#ccff00;--acid4:#ff2200;--acid5:#7b00ff;
 --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")
 }
-
 ::selection{background:var(--acid1);color:#000}
 ::-webkit-scrollbar{width:12px}
 ::-webkit-scrollbar-track{background:#000}
